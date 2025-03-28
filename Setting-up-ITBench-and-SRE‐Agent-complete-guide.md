@@ -6,6 +6,12 @@ This is a two component system. The first component is ITBench, a simulated appl
 [Python 3.12.9](https://www.python.org/downloads)  
 [Helm 3.16](https://helm.sh/docs/intro/install)  
 [Kubectl](https://kubernetes.io/docs/tasks/tools)  
+
+## Clone Repos
+```bash
+git clone git@github.com:IBM/ITBench-Scenarios.git
+git clone git@github.com:IBM/ITBench-SRE-Agent.git
+```
   
 ## ITBench Setup
 ### Create a local or remote cluster
