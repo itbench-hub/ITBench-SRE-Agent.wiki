@@ -8,8 +8,12 @@ This is a two component system. The first component is ITBench, a simulated appl
 [Kubectl](https://kubernetes.io/docs/tasks/tools)  
 
 ## Clone Repos
+ITBench
 ```bash
 git clone git@github.com:IBM/ITBench-Scenarios.git
+```
+SRE-Agent
+```bash
 git clone git@github.com:IBM/ITBench-SRE-Agent.git
 ```
   
