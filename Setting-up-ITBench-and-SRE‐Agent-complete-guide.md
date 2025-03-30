@@ -1,5 +1,5 @@
 ## Overview
-This is a two component system. The first component is ITBench, a simulated application environment into which faults are injected. This component can be run either locally or remotely. A local cluster can also be create on a VM and used remotely. The second component is SRE-Agent, an agent designed to diagnosis and remediate the problems in the ITBench. The agent is typically run locally using docker, but can also be run on a VM.  
+This is a two component system. The first component is ITBench, a simulated application environment into which faults are injected. This component can be run either locally or remotely. The second component is SRE-Agent, an agent designed to diagnosis and remediate the problems in the ITBench. The agent is typically run locally using docker, but can also be run on a VM.  
 
 ## Clone Repos
 ITBench
