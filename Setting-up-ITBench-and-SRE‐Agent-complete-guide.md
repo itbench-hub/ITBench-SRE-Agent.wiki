@@ -17,4 +17,4 @@ git clone git@github.com:IBM/ITBench-SRE-Agent.git
 Follow the setup instructions [here](https://github.com/IBM/ITBench-Scenarios/tree/main/sre#readme). In the [local cluster](https://github.com/IBM/ITBench-Scenarios/tree/main/sre#local-cluster) section follow the guide for setting up on RHEL.
 
 ## SRE-Agent (Setup on local machine)
-Follow the setup instructions [here](https://github.com/IBM/itbench-sre-agent#readme)
+Follow the setup instructions [here](https://github.com/IBM/itbench-sre-agent?tab=readme-ov-file#running-with-dockerpodman)
