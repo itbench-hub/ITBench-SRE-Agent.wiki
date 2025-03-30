@@ -1,7 +1,7 @@
 ## Overview
 This is a two component system. The first component is ITBench, a simulated application environment into which faults are injected. The second component is SRE-Agent, an agent designed to diagnosis and remediate the problems in the ITBench.  
 
-### This guide covers how to setup ITBench on the machine. It is possible to run them on separate devices, but this requires some extra network configuration steps.
+### This guide covers how to setup ITBench on the same machine. It is possible to run them on separate machines, but this requires some extra network configuration steps.
 
 ## Clone Repos
 ITBench
