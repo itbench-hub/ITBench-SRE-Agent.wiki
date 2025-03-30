@@ -12,7 +12,7 @@ git clone git@github.com:IBM/ITBench-SRE-Agent.git
 ```
   
 ## ITBench Setup
-Follow the setup instructions [here](https://github.com/IBM/ITBench-Scenarios/tree/main/sre)
+Follow the setup instructions [here](https://github.com/IBM/ITBench-Scenarios/tree/main/sre#readme)
 
 ## SRE-Agent Setup
-Follow the setup instructions [here](https://github.com/IBM/itbench-sre-agent)
+Follow the setup instructions [here](https://github.com/IBM/itbench-sre-agent#readme)
